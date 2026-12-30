@@ -1,6 +1,6 @@
 # Departmental-Store-Billing-System
 Billing System for a departmental store using MySQL
-# Billing System for a Departmental Store
+# Departmental-Store-Billing-System
 
 ## Project Description
 The Billing System for a Departmental Store is a MySQL database project designed to manage customer details, product information, employee records, billing operations, and payment transactions.
