@@ -46,7 +46,7 @@ The Billing System for a Departmental Store is a MySQL database project designed
 - Foreign Keys
 
 ## SQL File
-`Departmental_Store_Billing_System.sql`
+`Billing System of Departmental Stores.sql`
 
 ## Conclusion
 This project demonstrates how SQL can be used to manage departmental store billing operations, maintain product stock, track payments, and generate sales reports.
